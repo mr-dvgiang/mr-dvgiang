@@ -2,7 +2,7 @@
   "login": "mr-dvgiang",
   "level": 4,
   "overall": "A",
-  "overallPercentile": 0.8868338046085462,
+  "overallPercentile": 0.8881282401241921,
   "layout": "default",
   "class": {
     "name": "Warden",
@@ -37,9 +37,9 @@
     },
     {
       "code": "LUK",
-      "value": 5,
+      "value": 6,
       "rank": "A",
-      "percentile": 0.87168922554903
+      "percentile": 0.8841072699420367
     },
     {
       "code": "CHA",
@@ -55,13 +55,6 @@
       "from": "0",
       "to": "1",
       "at": "2026-12-12T08:42:29.138Z"
-    },
-    {
-      "kind": "level",
-      "subject": "Level",
-      "from": "3",
-      "to": "4",
-      "at": "2026-12-11T08:29:34.226Z"
     }
   ],
   "achievements": [
@@ -133,7 +126,7 @@
     {
       "id": "star-collector",
       "tier": 0,
-      "value": 5
+      "value": 6
     },
     {
       "id": "beacon",
@@ -193,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-18",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-17",
         "cleared": 0,
@@ -487,11 +485,6 @@
         "date": "2026-10-19",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-18",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -511,5 +504,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-17T21:09:49.852Z"
+  "syncedAt": "2026-12-18T21:05:19.760Z"
 }
