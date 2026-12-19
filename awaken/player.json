@@ -48,15 +48,7 @@
       "percentile": 0.6689367771328458
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "weekend-warrior",
-      "from": "0",
-      "to": "1",
-      "at": "2026-12-12T08:42:29.138Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-19",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-18",
         "cleared": 0,
@@ -480,11 +477,6 @@
         "date": "2026-10-20",
         "cleared": 0,
         "total": 3
-      },
-      {
-        "date": "2026-10-19",
-        "cleared": 0,
-        "total": 3
       }
     ],
     "perfectDays": 1,
@@ -504,5 +496,5 @@
       "weekend"
     ]
   },
-  "syncedAt": "2026-12-18T21:05:19.760Z"
+  "syncedAt": "2026-12-19T20:12:48.464Z"
 }
